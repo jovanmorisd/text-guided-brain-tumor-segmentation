@@ -1,0 +1,6 @@
+TextBRats.zip
+*.zip
+*.pth
+*.pt
+*.npy
+.ipynb_checkpoints/
