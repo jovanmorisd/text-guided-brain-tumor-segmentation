@@ -2,7 +2,7 @@
 
 Can a radiology report help a segmentation model find a brain tumor? This project tests that. It segments tumors in FLAIR MRI slices (BraTS 2020) and conditions a U-Net on CLIP embeddings of each patient's radiology report. It then compares the result with the same U-Net without text.
 
-- Code: [cs23b2058_ec23b1013_DL_project_code.ipynb](cs23b2058_ec23b1013_DL_project_code.ipynb)
+- Code: [text_guided_brain_tumor_segmentation.ipynb](text_guided_brain_tumor_segmentation.ipynb)
 - Report: [DL_Report.pdf](DL_Report.pdf)
 - Slides: [DL_ppt.pdf](DL_ppt.pdf)
 
